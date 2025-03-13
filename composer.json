@@ -1,0 +1,30 @@
+{
+    "name": "dedesfr/discord-logger",
+    "description": "A Laravel package to log messages to Discord channels",
+    "type": "library",
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^10.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "spatie/laravel-discord-alerts": "^1.5"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Dedesfr\\DiscordLogger\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Dedesfr\\DiscordLogger\\DiscordLoggerServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Dedesfr",
+            "email": "dede.saefurrohman@gmail.com"
+        }
+    ]
+}
